@@ -86,7 +86,7 @@ Auto/
 
 ### Data Type Detection
 
-The script automatically detects column types:
+The script automatically detects column types based on guidelines for SAS studio (No integers):
 
 | Data Pattern | Teradata Type |
 |--------------|---------------|
